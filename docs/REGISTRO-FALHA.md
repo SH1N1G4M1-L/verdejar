@@ -1,5 +1,5 @@
 # Registro da falha (máximo 1 página)
-- Integrantes: Vinícius (SH1N1G4M1-L) e PREENCHER nome do colega
+- Integrantes: Luan Oliveira, Lucas Verdelli e Vinicius Duarte
 - Problema provocado: na home, foi adicionada a tag `<img src="folha.png">` sem o atributo `alt`.
 - Etapa que falhou e mensagem do log (copiar o texto real):
 

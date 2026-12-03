@@ -2,7 +2,7 @@
 
 Site estático de uma empresa fictícia, publicado no Cloudflare Pages por uma pipeline Jenkins.
 
-Integrantes: Vinícius (SH1N1G4M1-L) e PREENCHER nome do colega
+Integrantes: Luan Oliveira, Lucas Verdelli e Vinicius Duarte
 Site publicado: https://verdejar-vinicius.pages.dev
 
 ## Fluxo

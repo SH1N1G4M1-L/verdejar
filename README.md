@@ -2,8 +2,8 @@
 
 Site estático de uma empresa fictícia, publicado no Cloudflare Pages por uma pipeline Jenkins.
 
-Integrantes: PREENCHER
-Site publicado: PREENCHER
+Integrantes: Vinícius (SH1N1G4M1-L) e PREENCHER nome do colega
+Site publicado: https://verdejar-vinicius.pages.dev
 
 ## Fluxo
 Branch -> Pull Request com revisão -> main -> Jenkins: SCM, HTMLHint, SonarQube, Quality Gate,

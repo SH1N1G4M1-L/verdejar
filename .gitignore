@@ -1,0 +1,9 @@
+.env
+*.tfstate
+*.tfstate.*
+tfplan
+*.tfplan
+.terraform/
+.scannerwork/
+.wrangler/
+node_modules/
